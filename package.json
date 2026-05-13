@@ -99,7 +99,7 @@
         "typescript": "next",
         "vinyl": "latest",
         "vinyl-sourcemaps-apply": "latest",
-        "xml2js": "^0.4.19"
+        "xml2js": "^0.6.2"
     },
     "scripts": {
         "prepare": "gulp build-eslint-rules",
